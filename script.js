@@ -4,12 +4,10 @@ document.addEventListener('DOMContentLoaded', function() {
     const button = document.getElementById('magicButton');
     const output = document.getElementById('output');
     const colorPicker = document.getElementById('colorPicker');
-    const heading = document.querySelector('h1');
-
-    // Color picker event listener - changes heading color
+    
+    // Color picker event listener - changes background gradient
     colorPicker.addEventListener('input', function() {
-        heading.style.color = colorPicker.value;
-        button.style.background = colorPicker.value;
+        document.body.style.background = `linear-gradient(135deg, ${colorPicker.value} 0%, #764ba2 100%)`;
     });
     
     // Array of AI-powered messages
@@ -31,4 +29,6 @@ document.addEventListener('DOMContentLoaded', function() {
         output.classList.add('show');
         
         // Log to console
-        console.log('Button clicked! Message:', randomMess
+        console.log('Button clicked! Message:', randomMessage);
+    });
+});
