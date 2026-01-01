@@ -3,6 +3,12 @@ document.addEventListener('DOMContentLoaded', function() {
     // Get references to HTML elements
     const button = document.getElementById('magicButton');
     const output = document.getElementById('output');
+    const colorPicker = document.getElementById('colorPicker');
+    
+    // Color picker event listener - changes background gradient
+    colorPicker.addEventListener('input', function() {
+        document.body.style.background = `linear-gradient(135deg, ${colorPicker.value} 0%, #764ba2 100%)`;
+    });
     
     // Array of AI-powered messages
     const messages = [
@@ -23,4 +29,6 @@ document.addEventListener('DOMContentLoaded', function() {
         output.classList.add('show');
         
         // Log to console
-        console.log('Button clicked! Message:', randomMess
+        console.log('Button clicked! Message:', randomMessage);
+    });
+});
